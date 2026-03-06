@@ -1,0 +1,27 @@
+# Node
+node_modules/
+
+# Build Electron
+dist/
+dist-electron
+release/
+out/
+build/
+
+# executables
+*.exe
+app-builder
+
+# logs
+*.log
+
+# database locale
+*.db
+*.sqlite
+
+# env
+.env
+
+# OS
+.DS_Store
+Thumbs.db
